@@ -13,3 +13,4 @@
 2025-01-29 20:36:13 +0000 - Removed deprecated code
 2025-01-29 14:02:24 +0000 - Added support for Docker deployment
 2025-01-29 08:38:29 +0000 - Refactored code to adhere to PEP 8 guidelines
+2025-01-30 10:07:17 +0000 - Refactored CSS for improved styling
