@@ -26,3 +26,4 @@
 2025-02-11 10:00:07 +0000 - Added support for file uploads
 2025-02-11 08:48:41 +0000 - Refactored code to adhere to PEP 8 guidelines
 2025-02-11 13:21:34 +0000 - Fixed broken links in documentation
+2025-02-13 15:16:59 +0000 - Added support for webhooks
