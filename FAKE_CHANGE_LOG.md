@@ -28,3 +28,4 @@
 2025-02-11 13:21:34 +0000 - Fixed broken links in documentation
 2025-02-13 15:16:59 +0000 - Added support for webhooks
 2025-02-13 15:33:50 +0000 - Fixed issue with infinite scroll
+2025-02-14 20:41:18 +0000 - Updated dependencies to latest versions
